@@ -72,7 +72,7 @@ variables:
   - pypi: { package: "matplotlib==3.10.0" }
   - pypi: { package: "scipy==1.17.0" }
   - pypi: { package: "geopandas" }
-  - pypi: { package: "sqlalchemy==2.0.36" }
+  - pypi: { package: "sqlalchemy==2.0.58" }  # pandas 3.1 needs >= 2.0.42 to recognise the engine (job failed from 3 Dec 2026)
   - pypi: { package: "psycopg2-binary==2.9.10" }
   - pypi: { package: "python-dotenv==1.2.2" }
 
